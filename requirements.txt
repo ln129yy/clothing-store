@@ -1,0 +1,5 @@
+Flask>=3,<4
+flask-cors>=5,<7
+PyMySQL>=1.1,<2
+certifi
+gunicorn>=22,<24
